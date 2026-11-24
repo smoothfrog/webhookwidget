@@ -10,7 +10,7 @@
     "check": "tsc --noEmit"
   },
   "dependencies": {
-    "webhookwidget": "^0.1.0"
+    "webhookwidget": "^0.2.0"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
